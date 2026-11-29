@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عدسة | استوديو تصوير فوتوغرافي</title>
+<meta name="description" content="عدسة: استوديو تصوير. بورتريه، أفراح، ومنتجات. شوف الشغل واحجز معادك.">
+<meta name="theme-color" content="#14100E">
+<style>
+:root{--ink:#14100E;--ink2:#241E1A;--cream:#F5EDE0;--amber:#D9A441;--amber-d:#B8862E;--clay:#8A5A44;--line:rgba(245,237,224,.16);--muted:#B9AE9C;--hh:70px;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Segoe UI","Tahoma","Noto Naskh Arabic","Noto Sans Arabic","Arial",sans-serif;background:var(--ink);color:var(--cream);line-height:1.85;font-size:17px;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+img,svg{display:block;max-width:100%}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+a{color:inherit}
+ul,ol{list-style:none}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:20px}
+section{scroll-margin-top:var(--hh)}
+.sec{padding-block:clamp(52px,8vw,104px)}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.78rem;font-weight:800;letter-spacing:.22em;color:var(--amber)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--amber)}
+.h2{font-size:clamp(1.9rem,5.6vw,3.2rem);line-height:1.3;font-weight:800;margin-block:10px 12px}
+.lead{font-size:1.08rem;color:var(--muted);max-width:34em}
+.shead{margin-bottom:clamp(26px,5vw,48px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 26px;border-radius:999px;border:2px solid var(--amber);background:transparent;color:var(--cream);font-weight:800;text-decoration:none;transition:transform .25s,background .25s,color .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.btn:active{transform:translateY(0)}
+.btn-primary{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.btn-primary:hover{background:var(--cream);border-color:var(--cream)}
+.btn-ghost:hover{background:var(--cream);color:var(--ink);border-color:var(--cream)}
+.btn-sm{min-height:44px;padding:0 20px;font-size:.95rem}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease;transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+.hdr{position:sticky;top:0;z-index:50;height:var(--hh);background:rgba(20,16,14,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,background .3s}
+.hdr.sc{border-color:var(--line);background:rgba(20,16,14,.95)}
+.hdr .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:42px;height:42px}
+.brand b{display:block;font-size:1.5rem;line-height:1;font-weight:800}
+.brand small{display:block;font-size:.62rem;letter-spacing:.34em;font-weight:800;color:var(--amber);font-family:Arial,sans-serif;direction:ltr;text-align:start;margin-top:3px}
+.nav{position:absolute;top:100%;inset-inline:0;background:var(--ink);border-bottom:2px solid var(--amber);padding:10px 20px 20px;display:grid;gap:2px;visibility:hidden;opacity:0;transform:translateY(-10px);transition:.25s}
+.nav.open{visibility:visible;opacity:1;transform:none}
+.nav a{display:block;padding:12px 6px;font-weight:700;text-decoration:none;border-bottom:1px dashed var(--line)}
+.nav a.act{color:var(--amber)}
+.hdr-r{display:flex;align-items:center;gap:8px}
+.burger{width:46px;height:46px;border-radius:50%;border:2px solid var(--amber);background:transparent;display:grid;place-items:center;color:var(--cream)}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:2.5px;background:currentColor;border-radius:2px;transition:.25s;position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;inset-inline-start:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span::after{top:0;transform:rotate(-45deg)}
+@media(min-width:900px){
+.nav{position:static;display:flex;gap:22px;padding:0;border:0;background:none;visibility:visible;opacity:1;transform:none}
+.nav a{border:0;padding:6px 2px}
+.burger{display:none}
+}
+/* hero */
+.hero{position:relative;padding-block:clamp(44px,7vw,96px);overflow:clip}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:34px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,7.4vw,4.4rem);line-height:1.22;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p{color:var(--muted);font-size:1.12rem;max-width:32em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tags span{display:inline-flex;align-items:center;gap:8px;background:var(--ink2);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.92rem}
+.tags .ic{width:18px;height:18px;color:var(--amber)}
+@media(min-width:960px){.hero .wrap{grid-template-columns:1.05fr .95fr}}
+/* services */
+.serv{background:var(--ink2)}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:18px}
+@media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+.scard{background:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;transition:transform .3s,border-color .3s}
+.scard:hover{transform:translateY(-6px);border-color:var(--amber)}
+.scard .dot{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;margin-bottom:16px;background:var(--ink2);border:1px solid var(--line);color:var(--amber)}
+.scard h3{font-size:1.25rem;font-weight:800;margin-bottom:8px}
+.scard p{color:var(--muted);font-size:.97rem}
+.scard ul{margin-top:12px;display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.scard li{display:flex;gap:9px;align-items:flex-start;font-size:.94rem;font-weight:600}
+.scard li .ic{width:17px;height:17px;color:var(--amber);margin-top:4px}
+/* gallery */
+.gal-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:640px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.gal-grid{grid-template-columns:repeat(3,1fr)}}
+.shot{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line)}
+.shot svg{width:100%;height:auto;transition:transform .5s}
+.shot:hover svg{transform:scale(1.04)}
+.shot figcaption{position:absolute;inset-inline:0;bottom:0;padding:26px 16px 12px;background:linear-gradient(transparent,rgba(20,16,14,.9));font-weight:800;font-size:.95rem}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.filters button{border:1px solid var(--line);background:var(--ink2);color:var(--cream);border-radius:999px;padding:8px 18px;font-weight:700;font-size:.92rem;transition:.25s}
+.filters button.on{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.shot.hide{display:none}
+/* process */
+.proc{background:var(--ink2)}
+.steps{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:820px){.steps{grid-template-columns:repeat(4,1fr)}}
+.step{background:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px;position:relative}
+.step b.n{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--amber);color:var(--ink);font-weight:800;font-size:1.1rem;margin-bottom:14px;font-family:Arial,sans-serif}
+.step h3{font-size:1.1rem;font-weight:800;margin-bottom:6px}
+.step p{color:var(--muted);font-size:.93rem}
+/* booking */
+.book-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+@media(min-width:960px){.book-grid{grid-template-columns:1fr 1fr;align-items:start}}
+.form{background:var(--ink2);border:1px solid var(--line);border-radius:var(--r);padding:clamp(20px,4vw,34px);display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.field{display:grid;grid-template-columns:minmax(0,1fr);gap:7px}
+.field label{font-weight:800;font-size:.95rem}
+.field input,.field select{min-height:50px;border:1px solid var(--line);border-radius:14px;padding:0 14px;background:var(--ink);color:var(--cream);font-size:1rem}
+.field input:focus,.field select:focus{outline:3px solid var(--amber);outline-offset:1px}
+.field .err{color:#E88A7A;font-size:.85rem;font-weight:700;min-height:1.2em}
+.frow{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+@media(min-width:620px){.frow{grid-template-columns:1fr 1fr}}
+.done{display:none;background:#1D2B1E;border:1px solid #3E6B42;border-radius:var(--r);padding:24px;text-align:center}
+.done.show{display:block}
+.done h3{color:#9CD0A2;font-size:1.3rem;margin-bottom:8px}
+.done p{font-size:.98rem;color:var(--cream)}
+.done .sum{margin-top:12px;background:var(--ink);border-radius:14px;padding:14px 18px;text-align:start;font-size:.94rem;display:grid;grid-template-columns:minmax(0,1fr);gap:4px}
+/* footer */
+.ftr{background:#0D0A09;border-top:1px solid var(--line);padding-block:clamp(40px,6vw,70px)}
+.ftr .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.ftr-brand{display:flex;align-items:center;gap:12px}
+.ftr-brand svg{width:46px;height:46px}
+.ftr-brand b{font-size:1.5rem}
+.ftr nav{display:flex;flex-wrap:wrap;gap:8px 22px}
+.ftr nav a{text-decoration:none;font-weight:700;color:var(--muted)}
+.ftr nav a:hover{color:var(--amber)}
+.ftr .lc{border-top:1px solid var(--line);padding-top:20px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.92rem;color:var(--muted)}
+.ftr .lc b{font-family:Arial,sans-serif;letter-spacing:.04em;color:var(--amber)}
+</style>
+</head>
+<body>
+<script>document.body.classList.add('js')</script>
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="عدسة - الرئيسية">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="12" width="40" height="28" rx="8" fill="none" stroke="#D9A441" stroke-width="2.5"/><circle cx="24" cy="26" r="9" fill="none" stroke="#D9A441" stroke-width="2.5"/><circle cx="24" cy="26" r="3.5" fill="#D9A441"/><path d="M16 12l3-5h10l3 5" fill="none" stroke="#D9A441" stroke-width="2.5" stroke-linejoin="round"/><circle cx="38" cy="18" r="1.6" fill="#D9A441"/></svg>
+      <span><b>عدسة</b><small>ADASA</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+      <a href="#services">الخدمات</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#process">طريقة الشغل</a>
+      <a href="#book">الحجز</a>
+    </nav>
+    <div class="hdr-r">
+      <a class="btn btn-primary btn-sm" href="#book">احجز معادك</a>
+      <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="القائمة"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<!-- hero -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">استوديو تصوير فوتوغرافي</span>
+      <h1 class="rv" style="--d:.08s">اللحظة بتعدّي، <em>الصورة بتفضل</em></h1>
+      <p class="rv" style="--d:.16s">عدسة استوديو متخصص في البورتريه والأفراح وتصوير المنتجات. بنسمعك الأول، وبعدين نطلّع الصورة اللي في دماغك.</p>
+      <div class="hero-cta rv" style="--d:.24s">
+        <a class="btn btn-primary" href="#book">احجز جلسة تصوير</a>
+        <a class="btn btn-ghost" href="#gallery">شوف الشغل</a>
+      </div>
+      <div class="tags rv" style="--d:.32s">
+        <span><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>التزام بالميعاد</span>
+        <span><svg class="ic" viewBox="0 0 24 24"><path d="M12 3l2.4 6.2H21l-5.2 4 2 6.4L12 15.5 6.2 19.6l2-6.4L3 9.2h6.6z"/></svg>تعديل احترافي للصور</span>
+        <span><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="4"/></svg>معدات حديثة</span>
+      </div>
+    </div>
+    <div class="hero-art rv" style="--d:.2s">
+      <svg viewBox="0 0 520 400" role="img" aria-label="رسمة كاميرا وفلاش">
+        <rect x="10" y="10" width="500" height="380" rx="30" fill="#1D1815" stroke="#D9A441" stroke-width="3"/>
+        <rect x="150" y="120" width="220" height="150" rx="26" fill="#2A231E" stroke="#D9A441" stroke-width="3"/>
+        <circle cx="260" cy="195" r="52" fill="#14100E" stroke="#D9A441" stroke-width="4"/>
+        <circle cx="260" cy="195" r="30" fill="none" stroke="#F5EDE0" stroke-width="3"/>
+        <circle cx="272" cy="183" r="9" fill="#F5EDE0"/>
+        <path d="M190 120l14-26h112l14 26" fill="#2A231E" stroke="#D9A441" stroke-width="3" stroke-linejoin="round"/>
+        <rect x="386" y="150" width="34" height="22" rx="6" fill="#D9A441"/>
+        <g stroke="#F2B544" stroke-width="4" stroke-linecap="round"><path d="M430 120l14-16M444 148h20M430 176l14 16"/></g>
+        <rect x="80" y="290" width="120" height="80" rx="14" fill="#2A231E" stroke="#8A5A44" stroke-width="3" transform="rotate(-6 140 330)"/>
+        <rect x="320" y="288" width="120" height="80" rx="14" fill="#2A231E" stroke="#8A5A44" stroke-width="3" transform="rotate(5 380 328)"/>
+        <circle cx="140" cy="325" r="18" fill="#D9A441" opacity=".85" transform="rotate(-6 140 330)"/>
+        <path d="M345 340l30-26 22 18 20-14" fill="none" stroke="#D9A441" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" transform="rotate(5 380 328)"/>
+      </svg>
+    </div>
+  </div>
+</section>
+<!-- services -->
+<section class="sec serv" id="services">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="eyebrow">الخدمات</span>
+      <h2 class="h2">إيه اللي بنصوّره؟</h2>
+      <p class="lead">ثلاث تخصصات، وكل واحد ليه أدواته وأسلوبه.</p>
+    </div>
+    <div class="cards">
+      <article class="scard rv">
+        <div class="dot"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4.5"/><path d="M4 20c1.5-4 5-5.5 8-5.5s6.5 1.5 8 5.5"/></svg></div>
+        <h3>بورتريه شخصي</h3>
+        <p>جلسة مريحة من غير رسميات، والنتيجة صور تعبّر عنك.</p>
+        <ul>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>إرشاد وقفات وتعابير أثناء الجلسة</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>خلفيات وإضاءة استوديو أو خارجي</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>تعديل دقيق مع الحفاظ على الملامح</li>
+        </ul>
+      </article>
+      <article class="scard rv" style="--d:.1s">
+        <div class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-4.6-9.3-9A5.4 5.4 0 0 1 12 7a5.4 5.4 0 0 1 9.3 5C19 16.4 12 21 12 21z"/></svg></div>
+        <h3>أفراح ومناسبات</h3>
+        <p>تغطية هادية من غير ما نزعج حد، وكل لحظة مهمة متصوّرة.</p>
+        <ul>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>تغطية كاملة من التحضير للختام</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>صور عفوية ورسمية للعيلة</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>تسليم منظم ومجدول</li>
+        </ul>
+      </article>
+      <article class="scard rv" style="--d:.2s">
+        <div class="dot"><svg class="ic" viewBox="0 0 24 24"><path d="M21 8l-9-5-9 5v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></div>
+        <h3>منتجات وبراندات</h3>
+        <p>صور تبيع: منتجك بإضاءة وزوايا تخلي تفاصيله واضحة.</p>
+        <ul>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>خلفيات بيضاء أو ستايل لايف ستايل</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>صور جاهزة للمتاجر والسوشيال</li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg>ثبات ستايل الصور لكل المنتجات</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+<!-- gallery -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="eyebrow">المعرض</span>
+      <h2 class="h2">من شغلنا</h2>
+      <p class="lead">اختار النوع وشوف الشغل المرتب.</p>
+    </div>
+    <div class="filters rv" id="filters" role="group" aria-label="فلترة المعرض">
+      <button class="on" data-f="all">الكل</button>
+      <button data-f="portrait">بورتريه</button>
+      <button data-f="wedding">أفراح</button>
+      <button data-f="product">منتجات</button>
+    </div>
+    <div class="gal-grid" id="gal">
+      <figure class="shot rv" data-cat="portrait">
+        <svg viewBox="0 0 360 260" aria-hidden="true"><rect width="360" height="260" fill="#2A231E"/><circle cx="180" cy="108" r="46" fill="#8A5A44"/><path d="M180 154c-52 0-86 30-92 76h184c-6-46-40-76-92-76z" fill="#8A5A44"/><circle cx="180" cy="108" r="46" fill="none" stroke="#D9A441" stroke-width="3"/><path d="M60 40l24 24M300 40l-24 24" stroke="#F2B544" stroke-width="4" stroke-linecap="round"/></svg>
+        <figcaption>بورتريه استوديو</figcaption>
+      </figure>
+      <figure class="shot rv" data-cat="wedding" style="--d:.06s">
+        <svg viewBox="0 0 360 260" aria-hidden="true"><rect width="360" height="260" fill="#241E1A"/><circle cx="140" cy="120" r="34" fill="#F5EDE0"/><circle cx="220" cy="120" r="34" fill="#D9A441"/><path d="M140 154c-36 0-60 22-66 60h132c-6-38-30-60-66-60z" fill="#F5EDE0"/><path d="M220 154c-36 0-60 22-66 60h132c-6-38-30-60-66-60z" fill="#D9A441"/><path d="M180 34c8-10 24-10 30 2 8-8 22-4 24 8" fill="none" stroke="#F2B544" stroke-width="4" stroke-linecap="round"/></svg>
+        <figcaption>لحظة زفاف</figcaption>
+      </figure>
+      <figure class="shot rv" data-cat="product" style="--d:.12s">
+        <svg viewBox="0 0 360 260" aria-hidden="true"><rect width="360" height="260" fill="#1D1815"/><rect x="130" y="70" width="100" height="140" rx="18" fill="#D9A441"/><rect x="146" y="88" width="68" height="50" rx="8" fill="#14100E"/><circle cx="180" cy="170" r="16" fill="#14100E"/><path d="M70 210h220" stroke="#8A5A44" stroke-width="4" stroke-linecap="round"/></svg>
+        <figcaption>تصوير منتج</figcaption>
+      </figure>
+      <figure class="shot rv" data-cat="portrait" style="--d:.18s">
+        <svg viewBox="0 0 360 260" aria-hidden="true"><rect width="360" height="260" fill="#262019"/><circle cx="180" cy="104" r="42" fill="#B9AE9C"/><path d="M180 146c-48 0-80 28-86 70h172c-6-42-38-70-86-70z" fill="#B9AE9C"/><rect x="40" y="30" width="60" height="60" rx="10" fill="none" stroke="#D9A441" stroke-width="3"/><rect x="260" y="170" width="60" height="60" rx="10" fill="none" stroke="#D9A441" stroke-width="3"/></svg>
+        <figcaption>بورتريه خارجي</figcaption>
+      </figure>
+      <figure class="shot rv" data-cat="wedding" style="--d:.24s">
+        <svg viewBox="0 0 360 260" aria-hidden="true"><rect width="360" height="260" fill="#2A211B"/><path d="M180 60c14-18 44-18 54 4 14-14 40-6 44 14" fill="none" stroke="#F2B544" stroke-width="5" stroke-linecap="round"/><circle cx="150" cy="150" r="26" fill="#F5EDE0"/><circle cx="212" cy="150" r="26" fill="#D9A441"/><path d="M120 190h122" stroke="#8A5A44" stroke-width="5" stroke-linecap="round"/></svg>
+        <figcaption>تفاصيل الفرح</figcaption>
+      </figure>
+      <figure class="shot rv" data-cat="product" style="--d:.3s">
+        <svg viewBox="0 0 360 260" aria-hidden="true"><rect width="360" height="260" fill="#1D1815"/><circle cx="180" cy="130" r="62" fill="none" stroke="#D9A441" stroke-width="10"/><circle cx="180" cy="130" r="34" fill="#2A231E" stroke="#F5EDE0" stroke-width="3"/><path d="M70 210h220" stroke="#8A5A44" stroke-width="4" stroke-linecap="round"/></svg>
+        <figcaption>لايف ستايل منتج</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<!-- process -->
+<section class="sec proc" id="process">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="eyebrow">طريقة الشغل</span>
+      <h2 class="h2">من الحجز للتسليم في أربع خطوات</h2>
+    </div>
+    <div class="steps">
+      <article class="step rv"><b class="n">1</b><h3>نسمعك</h3><p>مكالمة قصيرة نفهم فيها فكرتك والمود اللي عايزه.</p></article>
+      <article class="step rv" style="--d:.08s"><b class="n">2</b><h3>نخطط</h3><p>نحدد المكان والإضاءة والخلفيات المناسبة ليك.</p></article>
+      <article class="step rv" style="--d:.16s"><b class="n">3</b><h3>نصوّر</h3><p>جلسة مريحة ومنظمة، وانت شايف النتايج أول بأول.</p></article>
+      <article class="step rv" style="--d:.24s"><b class="n">4</b><h3>نسلّم</h3><p>تعديل احترافي وتسليم الصور في ميعاد متفق عليه.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- booking -->
+<section class="sec" id="book">
+  <div class="wrap book-grid">
+    <div class="rv">
+      <span class="eyebrow">الحجز</span>
+      <h2 class="h2">احجز جلستك</h2>
+      <p class="lead">سيب بياناتك ونوع التصوير اللي محتاجه، وهنرجع لك نأكد المعاد والتفاصيل.</p>
+    </div>
+    <div class="rv" style="--d:.12s">
+      <form class="form" id="bookform" novalidate>
+        <div class="frow">
+          <div class="field">
+            <label for="name">الاسم</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="مثال: مريم سامي">
+            <span class="err" id="e-name"></span>
+          </div>
+          <div class="field">
+            <label for="phone">رقم الموبايل</label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" dir="ltr" placeholder="01xxxxxxxxx">
+            <span class="err" id="e-phone"></span>
+          </div>
+        </div>
+        <div class="frow">
+          <div class="field">
+            <label for="type">نوع التصوير</label>
+            <select id="type" name="type">
+              <option value="">اختار النوع</option>
+              <option>بورتريه شخصي</option>
+              <option>فرح أو مناسبة</option>
+              <option>منتجات أو براند</option>
+              <option>حاجة تانية</option>
+            </select>
+            <span class="err" id="e-type"></span>
+          </div>
+          <div class="field">
+            <label for="when">الموعد المناسب</label>
+            <select id="when" name="when">
+              <option value="">اختار الموعد</option>
+              <option>خلال أسبوع</option>
+              <option>خلال شهر</option>
+              <option>لسه بخطط</option>
+            </select>
+            <span class="err" id="e-when"></span>
+          </div>
+        </div>
+        <button class="btn btn-primary" type="submit">ابعت طلب الحجز</button>
+      </form>
+      <div class="done" id="done" role="status">
+        <h3>وصلنا طلبك</h3>
+        <p>هنتواصل معاك قريب نأكد المعاد.</p>
+        <div class="sum" id="sum"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-brand">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="12" width="40" height="28" rx="8" fill="none" stroke="#D9A441" stroke-width="2.5"/><circle cx="24" cy="26" r="9" fill="none" stroke="#D9A441" stroke-width="2.5"/><circle cx="24" cy="26" r="3.5" fill="#D9A441"/><path d="M16 12l3-5h10l3 5" fill="none" stroke="#D9A441" stroke-width="2.5" stroke-linejoin="round"/></svg>
+      <b>عدسة</b>
+    </div>
+    <nav aria-label="روابط الفوتر">
+      <a href="#services">الخدمات</a>
+      <a href="#gallery">المعرض</a>
+      <a href="#process">طريقة الشغل</a>
+      <a href="#book">الحجز</a>
+    </nav>
+    <div class="lc">تصميم وتنفيذ <b>LoveCode</b></div>
+  </div>
+</footer>
+<script>
+(function(){
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav'),hdr=document.getElementById('hdr');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open);
+    document.body.classList.toggle('lock',open);
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.classList.remove('lock');}
+  });
+  addEventListener('scroll',function(){hdr.classList.toggle('sc',scrollY>10)},{passive:true});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  setTimeout(function(){document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})},1500);
+  var filters=document.getElementById('filters');
+  filters.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    filters.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+    var f=b.getAttribute('data-f');
+    document.querySelectorAll('#gal .shot').forEach(function(s){
+      s.classList.toggle('hide',f!=='all'&&s.getAttribute('data-cat')!==f);
+    });
+  });
+  var form=document.getElementById('bookform'),done=document.getElementById('done'),sum=document.getElementById('sum');
+  function setErr(id,msg){document.getElementById('e-'+id).textContent=msg||''}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var ok=true;
+    var v=function(id){return document.getElementById(id).value.trim()};
+    ['name','phone','type','when'].forEach(function(id){setErr(id)});
+    if(v('name').length<3){setErr('name','اكتب اسمك');ok=false}
+    if(!/^01[0-9]{9}$/.test(v('phone').replace(/[\s-]/g,''))){setErr('phone','اكتب رقم موبايل مصري صحيح (11 رقم يبدأ بـ 01)');ok=false}
+    if(!v('type')){setErr('type','اختار نوع التصوير');ok=false}
+    if(!v('when')){setErr('when','اختار الموعد المناسب');ok=false}
+    if(!ok)return;
+    sum.innerHTML='';
+    [['الاسم',v('name')],['الموبايل',v('phone')],['نوع التصوير',v('type')],['الموعد',v('when')]].forEach(function(p){
+      var d=document.createElement('div');var b=document.createElement('b');b.textContent=p[0]+': ';d.appendChild(b);d.appendChild(document.createTextNode(p[1]));sum.appendChild(d);
+    });
+    form.style.display='none';done.classList.add('show');
+    done.scrollIntoView({behavior:'smooth',block:'center'});
+  });
+})();
+</script>
+</body>
+</html>
