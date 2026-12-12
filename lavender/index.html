@@ -340,6 +340,16 @@ footer .bottom{padding-top:18px;display:flex;flex-wrap:wrap;gap:8px;justify-cont
 html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
 html.js .reveal.in{opacity:1;transform:none}
 html.nofx .reveal{opacity:1!important;transform:none!important;transition:none!important}
+@media(max-width:430px){
+  .nav{height:64px;gap:10px}
+  .brand img{width:38px;height:38px}
+  .brand b{font-size:16.5px}
+  .brand span span{display:none}
+  .cta-wa{padding:9px 13px;font-size:12px;gap:6px}
+  .cta-wa svg{width:14px;height:14px}
+  .hero{padding-top:22px}
+}
+
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
 <script>document.documentElement.classList.add('js');if(location.search.indexOf('nofx')>-1){document.documentElement.classList.add('nofx');}</script>
