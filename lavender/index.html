@@ -337,10 +337,12 @@ footer .bottom{padding-top:18px;display:flex;flex-wrap:wrap;gap:8px;justify-cont
 }
 .fab svg{width:18px;height:18px}
 @media(min-width:900px){.fab{display:none}}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
+html.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+html.js .reveal.in{opacity:1;transform:none}
+html.nofx .reveal{opacity:1!important;transform:none!important;transition:none!important}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
 </style>
+<script>document.documentElement.classList.add('js');if(location.search.indexOf('nofx')>-1){document.documentElement.classList.add('nofx');}</script>
 </head>
 <body>
 <div class="bar">التفصيل على المقاس · السعر وميعاد التسليم نتفق عليهم في الواتساب</div>
